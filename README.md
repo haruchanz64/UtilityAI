@@ -1,4 +1,4 @@
-# unity-utility-ai
+# UtilityAI
 
 Modular Utility AI runtime engine and UI Toolkit workbench for Unity. It pairs a pure-C# scoring engine (`UtilityScorer` and `UtilityBrainRunner`) with a `UtilityAIAgent` component, parametric response curves, a typed Blackboard, an EditMode What-If Simulator, and a Play Mode Live Runtime Debugger with JSON/CSV trace export.
 
@@ -29,7 +29,7 @@ Modular Utility AI runtime engine and UI Toolkit workbench for Unity. It pairs a
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/unity-utility-ai.git
+https://github.com/haruchanz64/UtilityAI.git
 ```
 
 ### Local package
@@ -39,7 +39,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.utility-ai": "file:../Plugins/unity-utility-ai"
+    "com.haruchanz64.utility-ai": "file:../Plugins/UtilityAI"
   }
 }
 ```
