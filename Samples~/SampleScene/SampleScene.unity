@@ -235,7 +235,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0119165ae773b97498de036a158f8534, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  brain: {fileID: 0}
+  brain: {fileID: 11400000, guid: d1000012000040008000000000000012, type: 2}
   defaultTarget: {fileID: 400001}
   decisionHistoryCapacity: 128
   tickAutomatically: 1
