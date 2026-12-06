@@ -9,7 +9,7 @@ Modular Utility AI runtime engine and UI Toolkit workbench for Unity. It pairs a
 - **Decision policies and anti-thrashing (`UtilityBrainAsset`):** Supports `HighestScore`, `WeightedTopK`, and `SoftmaxTemperature` candidate selection alongside per-behavior `CooldownSeconds`, `MinCommitmentSeconds`, `InertiaBonus`, `MinSwitchDelta`, and per-consideration `CanVeto` disqualification.
 - **Case-insensitive typed Blackboard (`UtilityBlackboard`):** Stores `float`, `int`, `bool`, `string`, `Vector3`, and `UnityEngine.Object` facts with `OnKeyChanged` notifications, automatic `int` to `float` fallback in `TryGetFloat`, and sorted `CaptureDebugEntries()` snapshots.
 - **TypeCache auto-discovery:** Any non-abstract, non-generic `[Serializable]` subclass of `UtilityConsiderationBase` or `UtilityActionBase` appears automatically in the Workbench consideration and action menus via `[SerializeReference]`.
-- **Three-tab UI Toolkit Workbench (`Tools > UtilityAI > Utility AI Workbench`):**
+- **Three-tab UI Toolkit Workbench (`Tools > Utility AI > Utility AI Workbench`):**
   - **Authoring & Curves:** Edit brain policy, behaviors, actions, considerations, and `ResponseCurve` parameters with a `Painter2D` curve plot (`ResponseCurveGraphElement`) and live X-input probe.
   - **What-If Simulator:** Auto-generates sliders and toggles for referenced `BlackboardFloatConsideration` and `BlackboardBoolConsideration` keys so you can test rankings in Edit Mode without entering Play Mode.
   - **Live Runtime Debugger:** Inspect enabled Play Mode `UtilityAIAgent` instances with ranked score bars, per-consideration `raw -> norm -> curve` readouts, live Blackboard view, Pause/Step controls, bounded ring-buffer tick scrubbing, and JSON/CSV export (`UtilityDecisionExporter`).
@@ -46,8 +46,8 @@ Add the package path to `Packages/manifest.json`:
 
 ## Quick start
 
-1. Open **Tools > UtilityAI > Utility AI Workbench** and click **New Brain** (or create an asset via **Assets > Create > UtilityAI > Utility Brain**).
-   - To inspect a complete four-behavior example right away, import the **Survival Guard AI Demo** sample from Package Manager and run **Tools > UtilityAI > Create Survival Guard Demo Brain**.
+1. Open **Tools > Utility AI > Utility AI Workbench** and click **New Brain** (or create an asset via **Assets > Create > UtilityAI > Utility Brain**).
+   - To inspect a complete four-behavior example right away, import the **Survival Guard AI Demo** sample from Package Manager and run **Tools > Utility AI > Create Survival Guard Demo Brain**.
 2. In **Authoring & Curves**, add behaviors, assign a `UtilityActionBase`, add considerations, and tune each `ResponseCurve` using the live `Painter2D` preview and `Preview Input X` slider.
 3. Switch to **What-If Simulator** to drag Blackboard sliders and toggles in Edit Mode and verify which behavior wins across edge cases.
 4. Attach `UtilityAIAgent` (from `UtilityAI.Runtime.Components`) to a scene GameObject, assign your `UtilityBrainAsset`, and optionally seed **Initial Blackboard Facts** (`initialFloats` and `initialBools`) or assign `Default Target`.
@@ -247,7 +247,7 @@ Import **Survival Guard AI Demo** (`Samples~/SurvivalGuardDemo`) from the Packag
 
 - `MissingHealthRatioConsideration`: TypeCache-discovered custom consideration computing `(MaxHealth - Health) / MaxHealth` for heal and flee curves.
 - `ConsumeMedkitAction`: TypeCache-discovered custom action with a cast timer (`CastTime`) that checks medkit count, restores health on the Blackboard, and decrements medkits on completion.
-- `GuardBrainDemoGenerator`: Editor menu item (**Tools > UtilityAI > Create Survival Guard Demo Brain**) that generates a four-behavior `UtilityBrainAsset` (`Attack Target`, `Use Medkit`, `Flee Threat`, `Patrol Area`) and opens it in the Workbench.
+- `GuardBrainDemoGenerator`: Editor menu item (**Tools > Utility AI > Create Survival Guard Demo Brain**) that generates a four-behavior `UtilityBrainAsset` (`Attack Target`, `Use Medkit`, `Flee Threat`, `Patrol Area`) and opens it in the Workbench.
 
 ## Testing
 

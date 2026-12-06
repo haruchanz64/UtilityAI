@@ -69,7 +69,7 @@ namespace UtilityAI.Editor.UI
         /// <summary>
         /// Opens or focuses the Utility AI Workbench window from the Unity Tools menu.
         /// </summary>
-        [MenuItem("Tools/UtilityAI/Utility AI Workbench", false, 100)]
+        [MenuItem("Tools/Utility AI/Utility AI Workbench", false, 100)]
         public static void ShowWindow()
         {
             var window = GetWindow<UtilityAIWorkbenchWindow>("Utility AI Workbench");

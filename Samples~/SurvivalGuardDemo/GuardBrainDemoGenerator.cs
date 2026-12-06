@@ -18,7 +18,7 @@ namespace UtilityAI.Samples.SurvivalGuard
         /// <summary>
         /// Prompts for an asset path, creates the Survival Guard demo brain asset, and opens it in <see cref="UtilityAIWorkbenchWindow"/>.
         /// </summary>
-        [MenuItem("Tools/UtilityAI/Create Survival Guard Demo Brain", false, 101)]
+        [MenuItem("Tools/Utility AI/Create Survival Guard Demo Brain", false, 101)]
         public static void CreateDemoBrain()
         {
             var path = EditorUtility.SaveFilePanelInProject(
