@@ -22,13 +22,8 @@
   "samples": [
           {
             "displayName": "Sample Scene",
-            "description": "Ready-to-play SampleScene with UtilityAIAgent, a 4-behavior runtime Survival Guard brain, and interactive blackboard sliders.",
+            "description": "Ready-to-play SampleScene with UtilityAIAgent and live blackboard sliders plus bundled Survival Guard demo generator and components.",
             "path": "Samples~/SampleScene"
-          },
-          {
-            "displayName": "Survival Guard Demo",
-            "description": "Editor demo generator and custom guard components for a 4-behavior Survival Guard UtilityBrainAsset.",
-            "path": "Samples~/SurvivalGuardDemo"
           }
         ]
 }
