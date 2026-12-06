@@ -28,7 +28,7 @@ namespace UtilityAI.Editor.UI
             LiveDebugger = 2
         }
 
-        private const string PackageStyleSheetPath = "Packages/com.haruchanz64.utilityai/Editor/UI/UtilityAIStyles.uss";
+        private const string PackageStyleSheetPath = "Packages/com.haruchanz64.utility-ai/Editor/UI/UtilityAIStyles.uss";
         private const string StyleSheetRelativePath = "Editor/UI/UtilityAIStyles.uss";
         private const float NarrowWindowBreakpoint = 760f;
         private const float StackedSplitBreakpoint = 640f;

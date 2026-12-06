@@ -1,5 +1,5 @@
 {
-  "name": "com.haruchanz64.utilityai",
+  "name": "com.haruchanz64.utility-ai",
   "version": "2.0.0",
   "displayName": "UtilityAI",
   "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",

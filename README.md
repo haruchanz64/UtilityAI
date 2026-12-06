@@ -39,7 +39,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.utilityai": "file:../Plugins/unity-utility-ai"
+    "com.haruchanz64.utility-ai": "file:../Plugins/unity-utility-ai"
   }
 }
 ```
