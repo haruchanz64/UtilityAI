@@ -1,29 +1,34 @@
 {
-  "name": "com.haruchanz64.utility-ai",
-  "version": "2.0.0",
-  "displayName": "UtilityAI",
-  "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
-  "unity": "6000.0",
-  "license": "MIT",
-  "keywords": [
-    "ai",
-    "utility-ai",
-    "behavior",
-    "decision-making",
-    "response-curve",
-    "debugger",
-    "ui-toolkit",
-    "unity-tool"
-  ],
-  "author": {
-    "name": "haruchanz64",
-    "url": "https://haruchanz64.github.io"
-  },
-  "samples": [
-    {
-      "displayName": "UtilityAI",
-      "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
-      "path": "Samples~/SurvivalGuardDemo"
-    }
-  ]
+  "name":  "com.haruchanz64.utility-ai",
+  "version":  "2.0.0",
+  "displayName":  "UtilityAI",
+  "description":  "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
+  "unity":  "6000.0",
+  "license":  "MIT",
+  "keywords":  [
+          "ai",
+          "utility-ai",
+          "behavior",
+          "decision-making",
+          "response-curve",
+          "debugger",
+          "ui-toolkit",
+          "unity-tool"
+        ],
+  "author":  {
+          "name":  "haruchanz64",
+          "url":  "https://haruchanz64.github.io"
+        },
+  "samples":  [
+          {
+            "displayName":  "Sample Scene",
+            "description":  "Ready-to-play SampleScene with UtilityAIAgent, a 4-behavior runtime Survival Guard brain, and interactive blackboard sliders.",
+            "path":  "Samples~/SampleScene"
+          },
+          {
+            "displayName":  "UtilityAI",
+            "description":  "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
+            "path":  "Samples~/SurvivalGuardDemo"
+          }
+        ]
 }
