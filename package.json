@@ -1,11 +1,11 @@
 {
-  "name":  "com.haruchanz64.utility-ai",
-  "version":  "2.0.0",
-  "displayName":  "UtilityAI",
-  "description":  "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
-  "unity":  "6000.0",
-  "license":  "MIT",
-  "keywords":  [
+  "name": "com.haruchanz64.utility-ai",
+  "version": "2.0.0",
+  "displayName": "UtilityAI",
+  "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
           "ai",
           "utility-ai",
           "behavior",
@@ -15,20 +15,20 @@
           "ui-toolkit",
           "unity-tool"
         ],
-  "author":  {
-          "name":  "haruchanz64",
-          "url":  "https://haruchanz64.github.io"
-        },
-  "samples":  [
+  "author": {
+         "name": "haruchanz64",
+         "url": "https://haruchanz64.github.io"
+       },
+  "samples": [
           {
-            "displayName":  "Sample Scene",
-            "description":  "Ready-to-play SampleScene with UtilityAIAgent, a 4-behavior runtime Survival Guard brain, and interactive blackboard sliders.",
-            "path":  "Samples~/SampleScene"
+            "displayName": "Sample Scene",
+            "description": "Ready-to-play SampleScene with UtilityAIAgent, a 4-behavior runtime Survival Guard brain, and interactive blackboard sliders.",
+            "path": "Samples~/SampleScene"
           },
           {
-            "displayName":  "UtilityAI",
-            "description":  "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
-            "path":  "Samples~/SurvivalGuardDemo"
+            "displayName": "Survival Guard Demo",
+            "description": "Editor demo generator and custom guard components for a 4-behavior Survival Guard UtilityBrainAsset.",
+            "path": "Samples~/SurvivalGuardDemo"
           }
         ]
 }
