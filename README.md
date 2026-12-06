@@ -29,7 +29,7 @@ Modular Utility AI runtime engine and UI Toolkit workbench for Unity. It pairs a
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/UtilityAI.git
+https://github.com/haruchanz64/unity-utility-ai.git
 ```
 
 ### Local package
@@ -39,7 +39,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.utilityai": "file:../Plugins/UtilityAI"
+    "com.haruchanz64.utilityai": "file:../Plugins/unity-utility-ai"
   }
 }
 ```
