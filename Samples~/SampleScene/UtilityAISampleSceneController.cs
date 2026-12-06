@@ -13,6 +13,7 @@ namespace UtilityAI.Samples.SampleScene
     /// Builds a runtime 4-behavior Survival Guard <see cref="UtilityBrainAsset"/> and provides
     /// interactive Play Mode sliders to watch <see cref="UtilityAIAgent"/> switch behaviors live.
     /// </summary>
+    [ExecuteAlways]
     [RequireComponent(typeof(UtilityAIAgent))]
     public sealed class UtilityAISampleSceneController : MonoBehaviour
     {
@@ -20,10 +21,16 @@ namespace UtilityAI.Samples.SampleScene
         private UtilityBrainAsset _brain;
         private string _activeBehavior = "(initializing)";
 
+        private void OnEnable()
+        {
+            ApplyActiveRenderPipelineDefaultMaterial();
+        }
+
         private void Awake()
         {
-            _agent = GetComponent<UtilityAIAgent>();
             ApplyActiveRenderPipelineDefaultMaterial();
+            if (!Application.isPlaying) return;
+            _agent = GetComponent<UtilityAIAgent>();
 
             _brain = BuildRuntimeBrain();
             _agent.onBehaviorChanged.AddListener(id => _activeBehavior = id);
@@ -36,6 +43,7 @@ namespace UtilityAI.Samples.SampleScene
 
         private void OnDestroy()
         {
+            if (!Application.isPlaying) return;
             if (_brain != null) Destroy(_brain);
         }
 
@@ -103,7 +111,7 @@ namespace UtilityAI.Samples.SampleScene
 
         private void OnGUI()
         {
-            if (_agent == null || _agent.Blackboard == null) return;
+            if (!Application.isPlaying || _agent == null || _agent.Blackboard == null) return;
             var bb = _agent.Blackboard;
             float health = bb.GetFloat("Health");
             float ammo = bb.GetFloat("Ammo");
@@ -129,11 +137,14 @@ namespace UtilityAI.Samples.SampleScene
 
         private static void ApplyActiveRenderPipelineDefaultMaterial()
         {
-            var rp = GraphicsSettings.defaultRenderPipeline;
+            var rp = GraphicsSettings.currentRenderPipeline ?? GraphicsSettings.defaultRenderPipeline;
             if (rp == null || rp.defaultMaterial == null) return;
             foreach (var renderer in FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
             {
-                if (renderer.sharedMaterial == null || renderer.sharedMaterial.name == "Default-Material")
+                if (renderer.sharedMaterial == null ||
+                    renderer.sharedMaterial.name == "Default-Material" ||
+                    renderer.sharedMaterial.shader == null ||
+                    renderer.sharedMaterial.shader.name == "Hidden/InternalErrorShader")
                 {
                     renderer.sharedMaterial = rp.defaultMaterial;
                 }
