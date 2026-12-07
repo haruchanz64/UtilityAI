@@ -1,7 +1,7 @@
 {
-  "name": "com.haruchanz64.utility-ai",
+  "name": "com.haruchanz64.utility-agents",
   "version": "2.0.0",
-  "displayName": "UtilityAI",
+  "displayName": "UtilityAgents",
   "description": "Unity Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger.",
   "unity": "6000.0",
   "license": "MIT",
