@@ -11,8 +11,8 @@ namespace UtilityAI.Editor
     [InitializeOnLoad]
     public sealed class QuickStartGuideWindow : EditorWindow
     {
-        private const string PackageId = "com.haruchanz64.utility-ai";
-        private const string PrimaryMenuPath = "Tools/Utility AI/Utility AI Workbench";
+        private const string PackageId = "com.haruchanz64.utility-agents";
+        private const string PrimaryMenuPath = "Tools/Utility Agents/Utility Agents Workbench";
         private static string ShownPrefKey => $"HaruChanZ64.QuickStartShown.{PackageId}.{Application.dataPath.GetHashCode()}";
 
         static QuickStartGuideWindow()
@@ -35,10 +35,9 @@ namespace UtilityAI.Editor
             }
         }
 
-        [MenuItem("Tools/Utility AI/Quick Start Guide", false, 102)]
         public static void OpenWindow()
         {
-            var window = GetWindow<QuickStartGuideWindow>(true, "Utility AI — Quick Start");
+            var window = GetWindow<QuickStartGuideWindow>(true, "Utility Agents — Quick Start");
             window.minSize = new Vector2(460f, 340f);
             window.maxSize = new Vector2(640f, 520f);
             window.Show();
@@ -52,7 +51,7 @@ namespace UtilityAI.Editor
             root.style.paddingLeft = 16;
             root.style.paddingRight = 16;
 
-            var title = new Label("Utility AI — Quick Start Guide");
+            var title = new Label("Utility Agents — Quick Start Guide");
             title.style.fontSize = 16;
             title.style.unityFontStyleAndWeight = FontStyle.Bold;
             title.style.marginBottom = 4;
@@ -69,8 +68,8 @@ namespace UtilityAI.Editor
             {
                 "1. Create a UtilityBrainAsset and configure behaviors, considerations, and parametric response curves.",
                 "2. Attach UtilityAIAgent to an AI character and assign the UtilityBrainAsset.",
-                "3. Open Tools > Utility AI > Utility AI Workbench to author curves, run EditMode What-If simulations, and inspect live Play Mode scoring.",
-                "4. Import the SurvivalGuardDemo sample from Package Manager to try Tools > Utility AI > Create Survival Guard Demo Brain."
+                "3. Open Tools > Utility Agents > Utility Agents Workbench to author curves, run EditMode What-If simulations, and inspect live Play Mode scoring.",
+                "4. Import the SurvivalGuardDemo sample from Package Manager to try Tools > Utility Agents > Create Survival Guard Demo Brain."
             };
 
             for (int i = 0; i < steps.Length; i++)
@@ -90,7 +89,7 @@ namespace UtilityAI.Editor
                 Close();
             })
             {
-                text = "Open Utility AI Workbench",
+                text = "Open Utility Agents Workbench",
                 style = { flexGrow = 1, height = 28 }
             };
 
