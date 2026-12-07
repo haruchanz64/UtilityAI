@@ -21,9 +21,9 @@
        },
   "samples": [
           {
-            "displayName": "Sample Scene",
+            "displayName": "Sample",
             "description": "Ready-to-play SampleScene with UtilityAIAgent and live blackboard sliders plus bundled Survival Guard demo generator and components.",
-            "path": "Samples~/SampleScene"
+            "path": "Samples~/Sample"
           }
         ]
 }
